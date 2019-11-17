@@ -92,3 +92,5 @@ Para sair do sistema, o usuário deve clicar no botão ![](https://github.com/US
     7. OBTENDO AJUDA 
 
 No menu do sistema, clicando no botão ajuda ![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/Images_wiki/ajuda_icon.png) o usuário terá acesso a informações importantes sobre o sistema: como entrar, como sair e como utilizar suas funcionalidades. E, ainda, um passo à passo de como instalar o sistema em seu computador.
+
+***
