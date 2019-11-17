@@ -33,8 +33,39 @@ Nesta seção também é possível cancelar as reuniões, basta clicar no botão
 
 Outra funcionalidade do Painel de Reuniões é a consulta, que fica localizada na parte superior direita da tela ![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/Images_wiki/procurar_icon.png). Para localizar uma reunião o usuário deverá digitar o título da reunião e em seguida clicar no botão ![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/Images_wiki/ok_icon.png).
 
-Para acessar a ata das reuniões, o usuário deve clicar no botão visualizar ata de reuniões - ![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/Images_wiki/visualizar_ata_icon.png) - ativas ou arquivadas e a seguinte tela com todas as informações mais importantes da reunião irá aparecer:
+Para acessar a ata das reuniões, o usuário deve clicar no botão visualizar ata de reuniões ![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/Images_wiki/visualizar_ata_icon.png) ativas ou arquivadas e a seguinte tela com todas as informações mais importantes da reunião irá aparecer:
 
 ![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/Images_wiki/ata.png)
 
 _Ata de Reunião._
+
+
+***
+
+    3. CADASTRO DE REUNIÕES
+
+A funcionalidade de cadastro de reuniões pode ser acessada através do botão ![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/Images_wiki/cadastro_icon.png) no menu do lado esquerdo superior da tela inicial (Painel de Reuniões).
+
+![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/Images_wiki/cadastro.png)
+_Cadastro de Reunião._
+
+Nesta seção o usuário cadastra as reuniões inserindo as seguintes informações: Título, data em que ocorrerá a reunião, horários de início e de fim da reunião, categoria e localização. Após preencher todos os campos clicar clicar no botão ![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/Images_wiki/ok_icon.png).
+
+Caso desista de cadastrar uma reunião basta clicar no botão ![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/Images_wiki/fechar_icon.png).
+Após criada, a reunião aparecerá na lista de reuniões ativas, no Painel de reuniões.
+Apenas após sua criação, uma reunião pode ter sua pauta adicionada, para isto o usuário deve acessar o Painel de reuniões e clicar na lupa ![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/Images_wiki/lupa_icon.png). Após clicar na lupa uma tela para adicionar a primeira pauta, adicionar mais pautas ou até mesmo excluir uma ou mais pautas.
+
+![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/Images_wiki/manipulando_atas.png)
+_Manipulando pautas._
+
+
+***
+
+    4. RELATÓRIOS
+
+Nesta seção será apresentado um relatório com as seguintes informações: Título da reunião, data da reunião, horários de início e de fim da reunião, duração da reunião e um somatório do total de horas de todas as reuniões.
+
+![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/Images_wiki/relatorios.png)
+_Relatórios._
+
+
