@@ -69,3 +69,26 @@ Nesta seção será apresentado um relatório com as seguintes informações: T�
 _Relatórios._
 
 
+
+***
+
+    5. EXCLUINDO UMA REUNIÃO
+
+Se o usuário cria uma reunião, mas não deseja arquivá-la e sim excluí-la permanentemente, esta ação pode ser feita em dois passos:
+
+1) clicar na ![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/Images_wiki/lupa_icon.png) lupa de uma reunião ativa.
+2) clicar no botão ![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/Images_wiki/excluir_icon.png) na tela que abrirá após a execução do passo 1.
+
+
+***
+
+    6. SAINDO DO SISTEMA
+
+Para sair do sistema, o usuário deve clicar no botão ![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/Images_wiki/sair_icon.png), localizado no canto direito superior de todas as telas do sistema.
+
+
+***
+
+    7. OBTENDO AJUDA 
+
+No menu do sistema, clicando no botão ajuda ![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/Images_wiki/ajuda_icon.png) o usuário terá acesso a informações importantes sobre o sistema: como entrar, como sair e como utilizar suas funcionalidades. E, ainda, um passo à passo de como instalar o sistema em seu computador.
