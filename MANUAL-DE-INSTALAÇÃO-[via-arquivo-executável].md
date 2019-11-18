@@ -40,7 +40,7 @@ Essa etapa de construção do banco de dados é fundamental visto que o aplicati
 ![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/Images_wiki/executar_aplicativo_reuniao.png)
 
 ***
-7) Acesse a página h
+7) Acesse a página, via browser, digitando a seguinte url: `http://localhost:4848/common/index.jsf `
 
 Acesse `Applications` e efetue um `Deploy` manual.
 
