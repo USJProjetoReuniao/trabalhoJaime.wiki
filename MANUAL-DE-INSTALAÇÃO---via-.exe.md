@@ -1,6 +1,6 @@
 # Setup Intall - via executável
 
-Se a versão a ser instalada no cliente não for através do netbeans esse tutorial deve ser seguido.
+**Se a versão a ser instalada no cliente não for através do netbeans esse tutorial deve ser seguido.**
 
 
 ***
@@ -37,7 +37,7 @@ Essa etapa de construção do banco de dados é fundamental visto que o aplicati
 ***
 6) Acessar o diretório padrão. E executar o aplicativo **Reuniao**. Caso a página não abrir automaticamente seguir os próximos procedimentos. 
 
-![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/executar_aplicativo_reuniao.png)
+![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/Images_wiki/executar_aplicativo_reuniao.png)
 
 ***
 7) Acesse a página h
