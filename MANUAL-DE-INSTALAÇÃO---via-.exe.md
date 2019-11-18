@@ -1,6 +1,6 @@
 # Setup Intall - via executável
 
-**Se a versão a ser instalada no cliente não for através do netbeans esse tutorial deve ser seguido.**
+_**Se a versão a ser instalada no cliente não for através do netbeans esse tutorial deve ser seguido.**_
 
 
 ***
