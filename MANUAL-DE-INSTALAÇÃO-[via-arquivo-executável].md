@@ -4,13 +4,13 @@ _**Se a versão a ser instalada no cliente não for através do netbeans esse tu
 
 
 ***
-1) Acessar o diretório padrão. E Acessar a pasta Setup, que contém os arquivos .dump do banco de dados mysql.
+1) Acessar o diretório padrão. E Acessar a pasta Setup, que contém os arquivos **.dump** do banco de dados mysql.
 
 ![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/Images_wiki/executar_aplicativo_reuniao.png)
 
 
 ***
-2) Instalar o MySQL 8. Link: https://dev.mysql.com/downloads/installer/
+2) Instalar o **MySQL 8**. Link: https://dev.mysql.com/downloads/installer/
 
 ![](https://github.com/USJProjetoReuniao/trabalhoJaime/blob/master/Images_wiki/mysql.jpg)
 
